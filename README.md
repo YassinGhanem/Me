@@ -38,5 +38,5 @@ Medical student and web builder from Alexandria, Egypt. I design and code clean,
 
 I'm open to part-time and freelance work, including websites for small businesses. I'm available about 20 hours a week.
 
-📩 Email: YOUR-EMAIL
-🔗 Portfolio: YOUR-PORTFOLIO-LINK
+📩 Email: Yassin.ghanem2009@gmail.com
+🔗 Portfolio: https://myportofolio-h91.pages.dev/
